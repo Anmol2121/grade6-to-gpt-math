@@ -60,7 +60,6 @@ To keep this repository clean and educational, every chapter follows a strict st
 ## How to Run the Code
 
 ```bash
-# Clone the repository (Replace YOUR-USERNAME with your GitHub username)
 git clone https://github.com/Anmol2121/grade6-to-gpt-math
 
 # Navigate to the directory
