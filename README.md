@@ -2,10 +2,12 @@
 
 > **"You don't truly understand a Large Language Model until you can build its math from scratch."**
 
-![Python](https://shields.io)
-![NumPy](https://shields.io)
-![Status](https://shields.io)
-![License](https://shields.io)
+
+![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-Vectorized-013243?logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-Visualization-11557c)
+![Status](https://img.shields.io/badge/Status-Learning%20in%20Progress-orange)
+![License](https://img.shields.io/badge/License-MIT-green)
 
 Welcome to **`grade6-to-gpt-math`**! This repository documents my ground-up journey of learning mathematics—starting from **6th-grade fundamentals** all the way to the **advanced math powering Transformers and GPT**—and implementing every single concept in Python from first principles.
 
