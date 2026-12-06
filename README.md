@@ -61,7 +61,7 @@ To keep this repository clean and educational, every chapter follows a strict st
 
 ```bash
 # Clone the repository (Replace YOUR-USERNAME with your GitHub username)
-git clone [https://github.com](https://github.com/Anmol2121/grade6-to-gpt-math)
+git clone https://github.com/Anmol2121/grade6-to-gpt-math
 
 # Navigate to the directory
 cd grade6-to-gpt-math
