@@ -13,7 +13,7 @@ Welcome to **`grade6-to-gpt-math`**! This repository documents my ground-up jour
 
 ---
 
-## 🎯 Why This Repository Exists
+## Why This Repository Exists
 Most people jump straight into PyTorch or HuggingFace without understanding what happens under the hood. My goal is to bridge the gap between school-level arithmetic and modern AI architectures by:
 1. **No Black Boxes:** Implementing every formula in **Pure Python** first before touching libraries like `NumPy`.
 2. **Code-First Intuition:** Turning abstract equations into working, testable Python scripts.
@@ -21,7 +21,7 @@ Most people jump straight into PyTorch or HuggingFace without understanding what
 
 ---
 
-## 🗺️ The Curriculum & Progress Tracker
+## The Curriculum & Progress Tracker
 
 ### Phase 1: The Foundation (Grade 6 – Grade 8)
 *Building numerical fluency and algebraic thinking.*
@@ -72,7 +72,7 @@ python phase1_foundations/01_number_systems/01_pure_python.py
 
 ---
 
-## 🤝 Connect & Follow the Journey
+## Connect & Follow the Journey
 If you're also learning AI from first principles, feel free to ⭐ **star this repo**, fork it, or open an issue to discuss math and code!
 
 - **LinkedIn:** [Anmol Chaudhary](https://www.linkedin.com/in/anmol007)
