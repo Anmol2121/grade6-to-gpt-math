@@ -60,7 +60,7 @@ To keep this repository clean and educational, every chapter follows a strict st
 ## 🚀 How to Run the Code
 
 ```bash
-# Clone the repository
+# Clone the repository (Replace YOUR-USERNAME with your GitHub username)
 git clone https://github.com
 
 # Navigate to the directory
