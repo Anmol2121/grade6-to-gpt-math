@@ -75,5 +75,4 @@ python phase1_foundations/01_number_systems/01_pure_python.py
 ## 🤝 Connect & Follow the Journey
 If you're also learning AI from first principles, feel free to ⭐ **star this repo**, fork it, or open an issue to discuss math and code!
 
-- **LinkedIn:** [Anmol Chaudhary](www.linkedin.com/in/anmol007)
-- **X (Twitter):** [@yourhandle](https://x.com)
+- **LinkedIn:** [Anmol Chaudhary](https://www.linkedin.com/in/anmol007)
